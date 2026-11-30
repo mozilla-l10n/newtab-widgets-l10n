@@ -22,8 +22,7 @@ wrexhamafc-tabs-legend = Gweld
 # “Matches” refers to the club's latest or next games
 wrexhamafc-tab-matches = Gemau
 wrexhamafc-tab-table = Tabl
-# “Fixtures” refers to the club's prior and upcoming scheduled matches, limited
-# to 5 listed matches total.
+# “Fixtures” refers to the club's recent results and upcoming scheduled matches.
 wrexhamafc-tab-fixtures = Gemau i Ddod
 wrexhamafc-competition-efl-championship = Pencampwriaeth EFL
 # FA stands for Football Association, don't translate

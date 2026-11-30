@@ -22,8 +22,7 @@ wrexhamafc-tabs-legend = View
 # “Matches” refers to the club's latest or next games
 wrexhamafc-tab-matches = Matches
 wrexhamafc-tab-table = Table
-# “Fixtures” refers to the club's prior and upcoming scheduled matches, limited
-# to 5 listed matches total.
+# “Fixtures” refers to the club's recent results and upcoming scheduled matches.
 wrexhamafc-tab-fixtures = Fixtures
 wrexhamafc-competition-efl-championship = EFL Championship
 # FA stands for Football Association, don't translate
