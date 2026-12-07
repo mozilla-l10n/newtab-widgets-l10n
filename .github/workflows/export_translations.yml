@@ -52,6 +52,7 @@ jobs:
         with:
           path: upstream
           token: ${{ secrets.FRAMED_WIDGET_TOKEN }}
+          sign-commits: true
           branch: l10n-export
           delete-branch: true
           add-paths: locales
